@@ -1,8 +1,36 @@
 # web-agent-playwright
 
+[![CI](https://github.com/shilpa-angadi/web-agent-playwright/actions/workflows/ci.yml/badge.svg)](https://github.com/shilpa-angadi/web-agent-playwright/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A **keyless, rule-driven browser agent** that completes web tasks against a bundled local site using
 Playwright, measured by **task success rate** on a held-out task set. There is no LLM: each task kind
 maps to a fixed, auditable sequence of browser actions. The whole thing runs offline and in CI.
+
+## Demo
+
+<img src="assets/demo.svg" alt="web-agent-playwright demo" width="720">
+
+```console
+$ uv run webagent eval
+[ok  ] the price of Alpine Down Jacket
+[ok  ] the price of Camp Sandal
+[ok  ] the price of Insulated Bottle
+[ok  ] the price of Summit 60L Pack
+[ok  ] how many products in Bags
+[ok  ] how many products in Jackets
+[ok  ] how many products in Footwear
+[ok  ] how many products in Accessories
+[ok  ] products priced over 100
+[ok  ] products priced over 50
+[ok  ] submit the contact form as Dana
+[ok  ] submit the contact form as Lee
+[ok  ] the price of a product that does not exist
+
+success 1.000 (13/13)
+```
+
+The rule-driven agent completing 13 browser tasks headless, including a not-found case it refuses to guess.
+
 
 ## Why it is built this way
 
