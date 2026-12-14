@@ -8,7 +8,7 @@ maps to a fixed, auditable sequence of browser actions. The whole thing runs off
 
 ## Demo
 
-<img src="assets/demo.svg" alt="web-agent-playwright demo" width="720">
+![The rule-driven agent completing the held-out task set against the bundled site, 13 of 13](https://raw.githubusercontent.com/shilpa-angadi/web-agent-playwright/demo-media/demo.gif)
 
 ```console
 $ uv run webagent eval
